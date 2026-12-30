@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="style1.css">
+  <style>
+    .row{
+    margin-bottom: 30px;
+    margin-top: 50px;
+    }
+    
+    .card {
+      background-color: rgb(155, 199, 224);
+      border: 1px solid rgb(155, 199, 224);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow:  0 4px 10px rgba(219, 112, 147, 0.12);
+    }
+    .card:hover {
+      transform: translate(-10px);
+      box-shadow: 0 6px 15px rgba(219, 112, 147, 0.25);
+    }
+  </style>
+</head>
+<body>
+    <header>
+    <div class="container-fluid p-5 bg-primary text-white text-center">
+        <img src="img/nước.png" alt="logo" class="logo">
+        <h1>KHU DU LỊCH SÔNG NƯỚC</h1>
+        <p>CÁC ĐỊA ĐIỂM ĐÁNG NHỚ</p>
+    </div>
+    </header>
+
+  <div class="container mt-5">  
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"> <i class="bi bi-house-add"></i>Trang chủ</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-suitcase2-fill"></i>Giới thiệu</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="bến tre.html">Bến Tre</a></li>
+              <li><a class="dropdown-item" href="đà nẵng.html">Đà nẵng</a></li>
+              <li><a class="dropdown-item" href="an giang.html">An Giang</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://www.google.com/goto?url=CAESjwEBxCJF1-Jiu0X4udSYkiacspUFuqFksXzGsQLCPgs2KZFFkMtliJTXhjWTtL8OZj5tNFf8qHMXv7MWbsZRBD2ilHmtUjxn7Ru3ioh6gyyb6XGanRqOi3m_gZKxa13UlXU4FWVIIl_3KVibCTA0bAJiWQp8Qo2VrsFqxbrok_IGHiLAzD3cM6Zmo11OaXaO1A"> <i class="bi bi-suitcase2-fill"></i>Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="tour.html" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-suitcase2-fill"></i>Tour</a>
+           
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Ý tưởng</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Tỉm</button>
+        </form>
+      </div>
+    </div>
+  </nav></div>
+
+  <div class="container mt-5"> 
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2000">
+          <img src="img/đà nẵng.jpg" class="d-block w-100" alt="..." >
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="img/cai rang.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="img/vl.jpg" class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+    <div class="container">
+            <div>
+                 <div class="mt">Miền Tây</div><div class="tk">luôn là điểm đến hấp dẫn với những dòng sông hiền hòa,
+                 chợ nổi nhộn nhịp và những miệt vườn trĩu quả quanh năm. Không chỉ sở hữu cảnh quan đậm chất sông nước,
+                  vùng đất này còn mang đến những trải nghiệm độc đáo như đi xuồng ba lá, thưởng thức đờn ca tài tử hay khám phá rừng tràm ngập nước.
+                   Nếu bạn đang tìm kiếm những điểm đến tiêu biểu nhất của du lịch miền Tây sông nước, 
+                   danh sách dưới đây sẽ giúp bạn lên kế hoạch cho hành trình khám phá trọn vẹn vẻ đẹp miền Tây Nam Bộ.</div>
+                <br>
+                <h2 class="mt">Du Lịch Miền Tây Sông Nước Có Gì Hấp Dẫn?</h2>
+                 <br>
+                <div class="tk">Miền Tây Nam Bộ nổi tiếng với hệ thống sông ngòi, kênh rạch chằng chịt cùng những cánh đồng,
+                 miệt vườn xanh mát quanh năm. Nét bình dị của cuộc sống ven sông cùng sự hiếu khách của người dân địa phương đã tạo nên sức hút riêng cho vùng đất này.</div>
+                <br>
+                <div class="tk">Đến miền Tây, du khách có cơ hội khám phá những trải nghiệm đậm chất sông nước như tham quan chợ nổi nhộn nhịp từ sáng sớm, 
+                ngồi xuồng ba lá len lỏi qua các con rạch nhỏ, thưởng thức trái cây tại miệt vườn,
+                 nghe đờn ca tài tử Nam Bộ và tham gia tát mương bắt cá cùng người dân địa phương.</div>
+                <img src="img/cai rang.jpg" height="800px" >
+                 <h1 class="mt">Chợ Nổi Cái Răng</h1>
+                 <h2>Chợ Nổi Cái Răng – Cần Thơ</h2>
+
+                <div class="tk">Chợ nổi Cái Răng là biểu tượng của du lịch miền Tây sông nước và là điểm đến không thể bỏ lỡ khi ghé thăm Cần Thơ.
+                Từ sáng sớm, hàng trăm ghe thuyền tấp nập mua bán nông sản, trái cây và các món ăn địa phương ngay trên sông. 
+                Du khách có thể ngồi thuyền len lỏi giữa dòng người mua bán, thưởng thức tô hủ tiếu nóng hay ly cà phê đậm chất miền Tây giữa không gian sông nước nhộn nhịp.</div>
+                <img src="img/cồn phụngg.jpg" height="800px">
+                <h1 class="mt">Cồn Phụng – Bến Tre</h1>
+                <div class="tk">Cồn Phụng là một trong những điểm du lịch nổi tiếng nhất của xứ dừa Bến Tre.
+                 Nơi đây thu hút du khách bởi những hàng dừa xanh mát, 
+                 các làng nghề truyền thống và những trải nghiệm đặc trưng của miền Tây sông nước. 
+                 Du khách có thể tham quan cơ sở sản xuất kẹo dừa, chèo xuồng qua những con rạch nhỏ, 
+                 thưởng thức đặc sản địa phương và tìm hiểu nét văn hóa đặc sắc của người dân vùng sông nước.</div>
+                 <img src="img/rừng tràm.jpg" height="800px">
+                   <div class="mt"> Rừng Tràm Trà Sư – An Giang</div>
+                 <div class="tk">Rừng Tràm Trà Sư được xem là một trong những điểm du lịch sinh thái nổi tiếng nhất miền Tây. 
+                    Du khách sẽ được ngồi xuồng len lỏi qua những cánh rừng tràm xanh ngát, 
+                    chiêm ngưỡng thảm bèo phủ kín mặt nước và ngắm nhìn hàng trăm loài chim sinh sống trong khu bảo tồn. 
+                    Đây là điểm đến lý tưởng cho những ai yêu thiên nhiên và muốn khám phá hệ sinh thái đặc trưng của miền Tây mùa nước nổi.</div>
+            </div>
+    </div>
+</body>
+</html>

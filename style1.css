@@ -1,0 +1,72 @@
+ body {
+    background-color: #EAF2FF;
+}
+/*    
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 0;
+}
+.row > .container-mt-5 {
+    width: 25%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.container-mt-5 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+.header.logo {
+    width: 250px;
+    height: auto;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+} */
+header .container-fluid {
+    position: relative;
+    min-height: 250px;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+}
+
+header h1,
+header p {
+    text-align: center;
+}
+.mt {
+    color: rgb(35, 207, 58);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 60px;
+}
+.tk {
+    font-size: 30px;
+}
+.tt {
+    font-size: 20px;
+}
+.card {
+    background-color: rgb(231, 224, 224);
+    border: 1px solid white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px white;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px white;
+}
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
